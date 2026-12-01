@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #3B9E22;
+  --color-light-primary: #166B00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #218704;
+  --color-light-on-primary-container: #F8FFEF;
+  --color-light-secondary: #3E6831;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #BCEDA7;
+  --color-light-on-secondary-container: #436D35;
+  --color-light-tertiary: #A8236E;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #C83F87;
+  --color-light-on-tertiary-container: #FFFBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #1A1E18;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #EAEEE8;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAFDF9;
+  --color-light-surface-container: #F4F8F2;
+  --color-light-surface-container-high: #EDF3EA;
+  --color-light-surface-container-highest: #E5EDE1;
+  --color-light-on-surface: #1A1E18;
+  --color-light-surface-variant: #E8F2E3;
+  --color-light-on-surface-variant: #556051;
+  --color-light-outline: #7B8676;
+  --color-light-outline-variant: #E4ECE0;
+  --color-light-inverse-surface: #2D312C;
+  --color-light-inverse-on-surface: #F5F8F3;
+  --color-light-inverse-primary: #78DD5B;
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Alata", sans-serif;
+  --font-body: "Alata", sans-serif;
+  --font-label: "Alata", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}

@@ -1,0 +1,592 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todos los Proyectos — Menoscal Tufiño Proyectos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6cad50aa49cd172f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#3B9E22',
+        'light-primary': '#166B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#218704',
+        'light-on-primary-container': '#F8FFEF',
+        'light-secondary': '#3E6831',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BCEDA7',
+        'light-on-secondary-container': '#436D35',
+        'light-tertiary': '#A8236E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C83F87',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1E18',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EAEEE8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAFDF9',
+        'light-surface-container': '#F4F8F2',
+        'light-surface-container-high': '#EDF3EA',
+        'light-surface-container-highest': '#E5EDE1',
+        'light-on-surface': '#1A1E18',
+        'light-surface-variant': '#E8F2E3',
+        'light-on-surface-variant': '#556051',
+        'light-outline': '#7B8676',
+        'light-outline-variant': '#E4ECE0',
+        'light-inverse-surface': '#2D312C',
+        'light-inverse-on-surface': '#F5F8F3',
+        'light-inverse-primary': '#78DD5B',
+        'dark-primary': '#78DD5B',
+        'dark-on-primary': '#073900',
+        'dark-primary-container': '#42A529',
+        'dark-on-primary-container': '#042A00',
+        'dark-secondary': '#A4D390',
+        'dark-on-secondary': '#103806',
+        'dark-secondary-container': '#27501B',
+        'dark-on-secondary-container': '#93C280',
+        'dark-tertiary': '#FFB0D0',
+        'dark-on-tertiary': '#63003D',
+        'dark-tertiary-container': '#EC5CA5',
+        'dark-on-tertiary-container': '#4B002D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DC',
+        'dark-surface': '#101410',
+        'dark-surface-dim': '#101410',
+        'dark-surface-bright': '#363A35',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#191D18',
+        'dark-surface-container': '#1D211C',
+        'dark-surface-container-high': '#272B26',
+        'dark-surface-container-highest': '#323631',
+        'dark-on-surface': '#E0E4DC',
+        'dark-surface-variant': '#3F4A3A',
+        'dark-on-surface-variant': '#BFCAB5',
+        'dark-outline': '#899481',
+        'dark-outline-variant': '#3F4A3A',
+        'dark-inverse-surface': '#E0E4DC',
+        'dark-inverse-on-surface': '#2D312C',
+        'dark-inverse-primary': '#176E00',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600&amp;family=Alata&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation (matches MenoscalTufinoLanding.html shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../landing/MenoscalTufinoLanding.html" class="flex items-center gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="32" height="8" rx="1" fill="#3B9E22"></rect>
+            <rect x="2" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+            <rect x="13.75" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+            <rect x="25.5" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface leading-tight">Menoscal Tufiño</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Proyectos</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../landing/MenoscalTufinoLanding.html#projects" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary transition-colors duration-state-change ease-state-change">Proyectos</a>
+          <a href="../landing/MenoscalTufinoLanding.html#typologies" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Tipologías</a>
+          <a href="../landing/MenoscalTufinoLanding.html#studio" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Estudio</a>
+          <a href="../landing/MenoscalTufinoLanding.html#consultation" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="../landing/MenoscalTufinoLanding.html#consultation" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm whitespace-nowrap bg-light-primary text-light-on-primary px-gutter-md sm:px-gutter-lg py-gutter-md rounded-sm font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Agendar Consulta</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header & Back Navigation -->
+      <section class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-xl pb-gutter-lg flex flex-col gap-gutter-lg">
+        <div>
+          <a href="../landing/MenoscalTufinoLanding.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Volver al Inicio</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Portafolio Completo</span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Todos los Proyectos</h1>
+          </div>
+
+          <!-- Typology Filter Pills (matching Directory Pages) -->
+          <nav aria-label="Tipologías de proyecto" class="flex flex-wrap items-center gap-gutter-sm">
+            <span data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-md">
+              <span data-design-text-token="label-md">Todos los Proyectos</span>
+            </span>
+
+            <a href="../buildings/BuildingsList.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Edificios</span>
+            </a>
+
+            <a href="../houses/HousesList.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Casas</span>
+            </a>
+
+            <a href="../malls/MallsList.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Centros Comerciales</span>
+            </a>
+
+            <a href="../civic/CivicList.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:border-light-primary hover:text-light-on-surface font-body text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Cívico y Urbano</span>
+            </a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- All Projects List (Buildings, Houses, Shopping Malls, Civic & Urban) -->
+      <section class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col gap-gutter-md">
+
+          <!-- Building 1 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgTlcoihwWAE_6wuvNKvNdBeZ1gxSa8365wts1Hg1Gup4UCRfeDXxNtkor4pgKSLvGCp-g54cWv-jzW0lWdVXjhwa3P_xbyTl1cHYfjHyHf8JHF8GgKCGcO6HPRjlS4rPjn4LwygJFOjpLdwON5zCC9e1gtK49xOb-TB5MXKMlLBVg2r2RkxRYTaMQNHvITOFzpesyQ97v4_VFfvNWWx4L4dYiAoEiW2zR-KlEJrfSB0T1pH_KjDdaMjFp" alt="Edificio corporativo Torre Veranda Norte" class="w-full h-full object-cover" data-stitch-original-src="e2b523add27d31a1===../../images/project_building.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Edificio</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2025</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Torre Veranda Norte</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Parasoles verticales de concreto y terrazas ajardinadas en altura.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">14,200 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">14 Pisos · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- House 1 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVLxwvUwVaT-2yupoREQZcOWTOkFFoAwLBSJj-M-nw_s_Y5l5kYfe_3u25sa5o411ChC9n59S124G-681KPuPqzrMWgTbtrx44GszOs1tvBssLqFc1RNFRVjQBLNPzaCVB6eeCge_MqM6eRKtbV2GjMXe5_UvUgYEYv3zEFfOTz7qUNSDkdfbnIotIKs4zH70T0uZRNOT5_4TMvs5Q0z9MjmYuSOwy3eSPy-cmUktImcpsQcRT4Jo" alt="Residencia con patio Casa Mirador del Valle" class="w-full h-full object-cover" data-stitch-original-src="9f5b2137c0579217===../../images/project_house.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Casa</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2025</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Casa Mirador del Valle</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Volúmenes de concreto visto en torno a un jardín sombreado.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">485 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">2 Niveles · Construida</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mall 1 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBty8_tyspTH3Kj0fnhE5Fr_0SxTGZt24dFgCGDv6gigm_S97UWuuZcCORaUGEbm6KDAAyU86DAASiTVBiuaZ7dIVBgpbh1mCh5RBWehb5Ijq2AbDnu-fVo2nKDYD7yxnRR9ypVS77r_hpRmpeHqpjeLQ36TPxVWJaF8rTKWM0ldCJZM42mJHQUkpk-hUE1aqIAe7AnX1pt5siJK_vvHAt6Q7w2hWQgnTACtZyuiOZ5y-Nkk-erLA" alt="Centro comercial abierto Paseo Comercial Jardines" class="w-full h-full object-cover" data-stitch-original-src="ca6d17d27601516b===../../images/project_mall.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Centro Comercial</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2025</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Paseo Comercial Jardines</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cubierta de madera y acero de gran luz sobre paseos ajardinados.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">38,600 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">3 Niveles · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Civic 1 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs6UqD-y2covjUyWE7rCqPXVrJpeyluVWpw3WmB6j5Ps9g8GG8YRgQUC894uPY85qpusG8Np4oD9nHnvng13xnLxsgqmKpMxdZHOVhtgzzfPhodBHrANG9leJ79TfFv0Nzmr6gnKZG_Z2h_DE2LM0Dob2lnpLOhBmxivi2ISsf9KmZpTjHOHD5zXIY5z7lxj9uN8Ej1XKIc0cVfP3sC1ZYgOQ3vZ_OPSeZdvHiIkxEdEc7burgIPa-" alt="Pabellón cívico Centro Cultural Alameda" class="w-full h-full object-cover" data-stitch-original-src="a51e8454b74a8f4e===../../images/project_civic.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Cívico y Urbano</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2025</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Centro Cultural Alameda</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Columnata de travertino, salas de exposición y plaza con espejo de agua.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">6,400 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">Plaza Pública · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Building 2 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1Km1fSYfYxnUMusqS4qZwWXRAmnCKfM5EVJ4aCsoW9yaVaPuTau7Xr5oCJJSS8RtFWIrP2WfIWnFV8munZWAt0-PCzP53OA_jXwzcVbWmx46A8ghIYUe6cAbxRzAghADb8MbDL79t1TLNFNmANxZ8X9fjwzNWzxSOMkNpBWn4tUEzv97ePfWn2dFeNHwzh2lyJF8yQnClh37KVHLooCHYQmTCmmBeJ9lMUcrNAyiMbv4yE5ZithdBnjw7" alt="Edificio residencial Edificio Mirador Central" class="w-full h-full object-cover" data-stitch-original-src="2711b2958286ed77===../../images/building_mirador.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Edificio</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Edificio Mirador Central</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Balcones en voladizo de concreto blanco con cielorrasos de madera.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">8,650 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">8 Pisos · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- House 2 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9a6uK0wHGqupIyuGfAFECjwvcgqFU-gMxQW9dvSbN3eGlF8uHLgGo2DaOmLXn8Gicn-Sul4BBc6htPmJXtn9IbwRaKmeAA58HtdsoTgnfXrrxV-j504y6t_iE8olEvehc14lma4kQj0NXdlob3i7tj7A-Nstntscy0qGamk41kD5rS64C8j4c6wuWpOmPTPlyJ8T_w21_FT6gtjyNkjjW6jfAHcAfRWuysfPi4iTKXqQrE2ip" alt="Residencia en ladera Casa Lomas Verdes" class="w-full h-full object-cover" data-stitch-original-src="d24d032b2a17178a===../../images/house_lomas.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Casa</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Casa Lomas Verdes</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Losas en voladizo de concreto blanco escalonadas sobre la pendiente.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">620 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">3 Niveles · Construida</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mall 2 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6v_9K5VAdoMRh_HEEN51Imlr16kML7jCdos5BMoxuyH8OyYYpLJyA2n8sTk0erSMjLP1Gsq6Kz9orcyqGja2h8maLI44nPLrMS2BuWb5iBQQj4Es_9Ok1wvRzQXha1NV1CtbeHCUVosx3SgusWzdvSEI4v7ffEmgLJv7gucKSvKRlaN1CEmjjITVJwsal8IEq5A8gPfw-LKnKgm5GlwBygxvSvoCfYqqNd0bcPhxzbez8zbQB" alt="Galería comercial con lucernario Galería Urbana Norte" class="w-full h-full object-cover" data-stitch-original-src="0209929ef9ac3ae8===../../images/mall_galeria.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Centro Comercial</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Galería Urbana Norte</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Atrio vidriado con luz natural, galerías de travertino y arbolado interior.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">52,400 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">4 Niveles · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Civic 2 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZguqWoWPHtG2oquf6G6Tkna-gcGS1vcH5-qgU6PAk0-F2GSHQnQFn5oq5ldlk7i41-0Ht2TO59YFWigDd4mN8qqUe2GmzGx29tb3t3xJdoCFK10LwwrMlFY3-vtAwb4j-zJEvbtPkhSWH3V1Uh6ShGOIVLpcj0LtO6XfCq1PC3mFw92UokcPDmaHY0DQgbKirBHz4UR5-EpxSYs9Xlp5oocfgXgFnfIre6nhQqT87c_Ri3ZfspG50tjIW" alt="Biblioteca de concreto y madera Biblioteca Pública del Parque" class="w-full h-full object-cover" data-stitch-original-src="a5f9c99141f8c024===../../images/civic_biblioteca.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Cívico y Urbano</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Biblioteca Pública del Parque</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Celosías de madera y patio de lectura con iluminación natural.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">4,200 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">3 Niveles · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Building 3 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPI11f06c0YXVG_VHUGStM2RfJvJO95IlmH1_UlcGx3HzS2PdJcE9l4vNZbN7hN2n4SvUqWzHROoFqnEZ0ykr5gCWBYA5NrGtVahg4E_7T0zgHlz-GzvJcerdSLtVzhWm0D8FSMY6KzBnvl-WTAPc9LiFXlQfm9YoyMawHBBLps2Or8Mee8lYQBYlypmApqImwDoReSS_6_o8V4wcgYnS14h4-TTZBYBYtEH0oYPmSzeVzl0V0ceu1Kb1cew" alt="Edificio sostenible de oficinas Torre Botánica Sur" class="w-full h-full object-cover" data-stitch-original-src="449fc3a6b631e4e6===../../images/building_botanica.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Edificio</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2026</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Torre Botánica Sur</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Fachada bioclimática de vidrio con bandas vegetales verticales.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">19,400 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">18 Pisos · En Obra</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- House 3 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhO2YWQPpfgkqaoFMAM2l34MnVKURVH3XjEab3c7vhRTPj5wXL9NlYcKb3s_IrwyCsG2vD6fADiz7vvgYxXLCnqLXb2JrQsSSU1n7T-c2Fd-8J2-zSGGExGXRtERn04tW-r8U7JaIbeXqfkQHtQBU1teabdMLxywPZ4aoVZfgqaIIc7u5Ok6skK7u1VR2vSX1zupZseHu4AEmT7goePiGUB86WZj_JENoro84RkGYP1DBsbS-ZxQ" alt="Pabellón de madera y piedra Residencia del Bosque" class="w-full h-full object-cover" data-stitch-original-src="2ee86c3b34a578f2===../../images/house_bosque.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Casa</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2026</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Residencia del Bosque</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Aleros profundos de cedro y basamentos de piedra entre árboles maduros.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">390 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">1 Nivel · En Obra</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mall 3 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuYfM3OP_afYhdumRMrfwdpFoFU1GdMtknw_ox5EruochNjwhoD69pCSs0auOmNynbZbOhjPW0No5jpy1eY36O_kWe5t9xvSk1ngPJpqOvs35dcrKwQPE01P7H_AukVmr_1jBF7oPdcej9rAcn5VFyI6HVpYNR0bTBIbaPD7Ks7sgiRP6lwKszbfmQZprkLIm_Xb70CxVVL9-FFxsW1T32iKKNivCpsyi3F2qTM2KE4sPzrC8" alt="Plaza comercial vecinal Plaza del Sol Mercado" class="w-full h-full object-cover" data-stitch-original-src="ad35a7bf4d0ad1b6===../../images/mall_plaza.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Centro Comercial</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2026</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Plaza del Sol Mercado</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Columnatas de concreto blanco que enmarcan patios gastronómicos sombreados.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">16,200 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">2 Niveles · En Obra</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Civic 3 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoqm0Z2frglEh_XAnAsMqPvbcmJwpHtGQIEQVFFf9Ps5vxZrOtKBsiUyQaDZEU2KrreZGVwsdo8HH9gkqRiy4UwjKS2NA9V8dVS2iWsOCBTOVSquQZXvBGMAdHrn_pm3YN-TF_yAZ0PSPn9nn_pAQp4-xyWlBGYXZEwIxX4bkjJYD1TBHxjC45wnMyJB2vmky3VMYhsYI9EkD0oPM_BY51-ckDtlJ1qJ1gCMk6GkP5bojzKk0-Kg" alt="Paseo urbano y terrazas de concreto Parque Lineal del Río" class="w-full h-full object-cover" data-stitch-original-src="2257d9e5e5009644===../../images/civic_parque.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Cívico y Urbano</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2026</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Parque Lineal del Río</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Terrazas cívicas esculpidas, pérgolas de sombra y ciclovías.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">4.5 ha</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">Frente Fluvial · En Obra</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Building 4 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2J25vHxjMSKg64AJTUB1sA_sDD-4wByP8XVfd8dhkKZHFvNk21_FV0Zx8qThC4bel1roVzWU2S1LvY2oSE3YaT40OwWoBHEvEjJmldU8bn73qqJURovBvwoH42NJ7TSch7p7wrRNwyo2MBIowfOSarIjY-s_Jm45RK7ax9v_cEj69hpvKMN7iL3hU-20eXDpqhzxu7LQjKvDuzuSFiDjJm76Z541KNatW9XgDZDxX_smVmLFm9HhhoyTLHw" alt="Edificio de uso mixto Complejo Corporativo Alborada" class="w-full h-full object-cover" data-stitch-original-src="8c737219e8109b31===../../images/building_alborada.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Edificio</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Complejo Corporativo Alborada</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Columnata rítmica de concreto sobre plaza comercial en planta baja.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">11,800 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">10 Pisos · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- House 4 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjR7WIkVeBR8O7PjWTuZPWxjPn34bkmWL-fMcm1stoMmIVylZC13x1cV_Lks3KjhTziOGU-WLxfAECe79tRHWpaa-dCg9U9cIg5U2d5hwv1FHCR7kwrzxktKDDj7zHPhdfdmzU4Jz3BUTAWl-2KFEO4v4FLVKlnNjLa93uwP8JiMoba73QvCF_37pCSzYpJY6Z8aS7Hr1Me2fMX9o5lBTh4vlS9gvsg6Ug0zaeNPPa1KZmU-o" alt="Casa costera de piedra caliza Villa Costa Serena" class="w-full h-full object-cover" data-stitch-original-src="56d540a76a9f1b66===../../images/house_costa.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Casa</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Villa Costa Serena</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Muros de piedra caliza clara, pérgolas sombreadas y espejo de agua.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">540 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">2 Niveles · Construida</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mall 4 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfLq6YSdltnGg0oCgnq1IrpTQZEgGdZTOqdpTDSnv5d1NfQd1szi3OVKpdtCS8H5IU0RoNC5BrRTyy9zn1DLJFwooSYB1GOuSqv9HjoEOWLzCtkZGRKaTL_zexKFLVFoDJgvvOeno0j8Za6iORmYrdUIuQ9bAuK7wZYp9Xtp2ExWxIHznGQOL9sK8VsT9_uNa_JtYqbl3XATl-j6oHDdF96lSkFrWdnEQRfQxzBDWxn0WOGkIg" alt="Mercado de acero y madera Mercado Central Alameda" class="w-full h-full object-cover" data-stitch-original-src="98df359211591683===../../images/mall_mercado.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Centro Comercial</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Mercado Central Alameda</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cerchas de madera con claraboyas y nave comercial peatonal abierta.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">21,900 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">2 Niveles · Construido</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Civic 4 -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-4 aspect-[4/3] md:aspect-[16/10] w-full bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrByUqOHvWWgUYVIMzfGYXF_uT1CqaU9nRuVgWgik9D_5R4AbRXOn9FS40G865JToygjDU7bKhZqHXQTnygE91EanULXY4bTiFdTuMPVCUsYjoSM085MFIerFPb06CuPyFhCxKl-U4klYMLjtC0N8XmBTzLUEhWXwF66XxGpErJynoPga93yIWZ40AHH15emD_TPuYZhEfx9IsHI7LJN61kiQ0_dHfFbIhrVZVHYlEcL92wc2AVfqg" alt="Columnata de vidrio y plaza central Campus de Innovación Urbana" class="w-full h-full object-cover" data-stitch-original-src="bd98ebf991be667d===../../images/civic_campus.jpg">
+            </div>
+            <div class="md:col-span-8 p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Cívico y Urbano</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider tabular-nums">· 2024</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Campus de Innovación Urbana</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Columnata de vidrio y acero que conecta laboratorios y patio central.</p>
+              </div>
+              <div class="flex sm:flex-col sm:items-end gap-gutter-md sm:gap-gutter-xs shrink-0">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">12,800 m²</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tabular-nums">4 Edificios · Construido</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (matches MenoscalTufinoLanding.html shell) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="32" height="8" rx="1" fill="#3B9E22"></rect>
+            <rect x="2" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+            <rect x="13.75" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+            <rect x="25.5" y="13" width="8.5" height="21" rx="1" fill="#3B9E22"></rect>
+          </svg>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Menoscal Tufiño Proyectos</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg text-light-on-surface-variant">
+          <span data-design-text-token="body-md" class="font-body text-body-md">estudio@menoscaltufino.com</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Edificios · Casas · Centros Comerciales · Urbano</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
