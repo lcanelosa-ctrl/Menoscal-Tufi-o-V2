@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
-import { DIRECTORY_META } from './data/projects';
-import { Footer } from './components/Footer';
-import { Header } from './components/Header';
-import { LandingPage } from './components/LandingPage';
-import { DirectoryPage } from './components/DirectoryPage';
-import { ProjectDetailModal } from './components/ProjectDetailModal';
+import { DIRECTORY_META } from './projects';
+import { Footer } from './Footer';
+import { Header } from './Header';
+import { LandingPage } from './LandingPage';
+import { DirectoryPage } from './DirectoryPage';
+import { ProjectDetailModal } from './ProjectDetailModal';
 import { ArchitecturalProject, PageView, ProjectCategory } from './types';
 
 function getViewFromHash(): PageView {

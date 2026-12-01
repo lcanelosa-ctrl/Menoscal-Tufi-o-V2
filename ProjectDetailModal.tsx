@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
-import { CATEGORY_TO_VIEW } from '../data/projects';
-import { ArchitecturalProject, PageView, ProjectCategory } from '../types';
+import { CATEGORY_TO_VIEW } from './projects';
+import { ArchitecturalProject, PageView, ProjectCategory } from './types';
 import { ArchitecturalImage } from './ArchitecturalImage';
 
 interface ProjectDetailModalProps {

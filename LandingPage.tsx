@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useRef, useState } from 'react';
-import { CONSULTATION_TYPE_OPTIONS, HERO_IMAGE, PROJECTS } from '../data/projects';
-import { ArchitecturalProject, PageView, ProjectCategory } from '../types';
+import { CONSULTATION_TYPE_OPTIONS, HERO_IMAGE, PROJECTS } from './projects';
+import { ArchitecturalProject, PageView, ProjectCategory } from './types';
 import { ArchitecturalImage } from './ArchitecturalImage';
 
 interface LandingPageProps {

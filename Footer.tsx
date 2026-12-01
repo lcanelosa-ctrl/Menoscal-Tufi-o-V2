@@ -1,4 +1,4 @@
-import { PageView } from '../types';
+import { PageView } from './types';
 import { BrandMark } from './BrandMark';
 
 interface FooterProps {
