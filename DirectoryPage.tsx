@@ -1,5 +1,5 @@
-import { DIRECTORY_META, PROJECTS } from '../data/projects';
-import { ArchitecturalProject, PageView } from '../types';
+import { DIRECTORY_META, PROJECTS } from './projects';
+import { ArchitecturalProject, PageView } from './types';
 import { ArchitecturalImage } from './ArchitecturalImage';
 
 interface DirectoryPageProps {
