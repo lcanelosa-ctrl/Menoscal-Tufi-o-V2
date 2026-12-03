@@ -61,7 +61,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Parasoles verticales de concreto y terrazas ajardinadas en altura.',
     directoryDescription: 'Parteluces verticales de hormigón y terrazas ajardinadas en altura.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCgTlcoihwWAE_6wuvNKvNdBeZ1gxSa8365wts1Hg1Gup4UCRfeDXxNtkor4pgKSLvGCp-g54cWv-jzW0lWdVXjhwa3P_xbyTl1cHYfjHyHf8JHF8GgKCGcO6HPRjlS4rPjn4LwygJFOjpLdwON5zCC9e1gtK49xOb-TB5MXKMlLBVg2r2RkxRYTaMQNHvITOFzpesyQ97v4_VFfvNWWx4L4dYiAoEiW2zR-KlEJrfSB0T1pH_KjDdaMjFp',
+      '/images/torre-veranda-norte.jpg',
     imageAlt: 'Edificio corporativo Torre Veranda Norte con terrazas ajardinadas',
     featured: true,
     location: 'Distrito Financiero Norte',
