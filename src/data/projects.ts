@@ -83,7 +83,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Volúmenes de concreto visto en torno a un jardín sombreado.',
     directoryDescription: 'Volúmenes de hormigón visto alrededor de un patio ajardinado.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAVLxwvUwVaT-2yupoREQZcOWTOkFFoAwLBSJj-M-nw_s_Y5l5kYfe_3u25sa5o411ChC9n59S124G-681KPuPqzrMWgTbtrx44GszOs1tvBssLqFc1RNFRVjQBLNPzaCVB6eeCge_MqM6eRKtbV2GjMXe5_UvUgYEYv3zEFfOTz7qUNSDkdfbnIotIKs4zH70T0uZRNOT5_4TMvs5Q0z9MjmYuSOwy3eSPy-cmUktImcpsQcRT4Jo',
+      '/images/casa-mirador-del-valle.jpg',
     imageAlt: 'Residencia privada minimalista de concreto y vidrio Casa Mirador del Valle',
     featured: true,
     location: 'Laderas del Valle Oriental',
@@ -105,7 +105,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Cubierta de madera y acero de gran luz sobre paseos ajardinados.',
     directoryDescription: 'Cubierta de acero y madera de grandes luces sobre senderos ajardinados.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBty8_tyspTH3Kj0fnhE5Fr_0SxTGZt24dFgCGDv6gigm_S97UWuuZcCORaUGEbm6KDAAyU86DAASiTVBiuaZ7dIVBgpbh1mCh5RBWehb5Ijq2AbDnu-fVo2nKDYD7yxnRR9ypVS77r_hpRmpeHqpjeLQ36TPxVWJaF8rTKWM0ldCJZM42mJHQUkpk-hUE1aqIAe7AnX1pt5siJK_vvHAt6Q7w2hWQgnTACtZyuiOZ5y-Nkk-erLA',
+      '/images/paseo-comercial-jardines.jpg',
     imageAlt: 'Centro comercial al aire libre Paseo Comercial Jardines con cubierta de madera',
     featured: true,
     location: 'Avenida Jardines del Sur',
@@ -127,7 +127,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Columnata de travertino, salas de exposición y plaza con espejo de agua.',
     directoryDescription: 'Columnata de travertino, salas de exposición y plaza de agua.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBs6UqD-y2covjUyWE7rCqPXVrJpeyluVWpw3WmB6j5Ps9g8GG8YRgQUC894uPY85qpusG8Np4oD9nHnvng13xnLxsgqmKpMxdZHOVhtgzzfPhodBHrANG9leJ79TfFv0Nzmr6gnKZG_Z2h_DE2LM0Dob2lnpLOhBmxivi2ISsf9KmZpTjHOHD5zXIY5z7lxj9uN8Ej1XKIc0cVfP3sC1ZYgOQ3vZ_OPSeZdvHiIkxEdEc7burgIPa-',
+      '/images/centro-cultural-alameda.jpg',
     imageAlt: 'Pabellón cívico con columnata de travertino Centro Cultural Alameda',
     featured: true,
     location: 'Parque Histórico La Alameda',
@@ -149,7 +149,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Balcones en voladizo de concreto blanco con cielorrasos de madera.',
     directoryDescription: 'Balcones en voladizo de hormigón blanco con cielos de madera.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD1Km1fSYfYxnUMusqS4qZwWXRAmnCKfM5EVJ4aCsoW9yaVaPuTau7Xr5oCJJSS8RtFWIrP2WfIWnFV8munZWAt0-PCzP53OA_jXwzcVbWmx46A8ghIYUe6cAbxRzAghADb8MbDL79t1TLNFNmANxZ8X9fjwzNWzxSOMkNpBWn4tUEzv97ePfWn2dFeNHwzh2lyJF8yQnClh37KVHLooCHYQmTCmmBeJ9lMUcrNAyiMbv4yE5ZithdBnjw7',
+      '/images/edificio-mirador-central.jpg',
     imageAlt: 'Edificio residencial Edificio Mirador Central con balcones en voladizo',
     featured: false,
     location: 'Corredor Residencial Central',
@@ -171,7 +171,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Losas en voladizo de concreto blanco escalonadas sobre la pendiente.',
     directoryDescription: 'Losas blancas en voladizo escalonadas con la pendiente.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrB9a6uK0wHGqupIyuGfAFECjwvcgqFU-gMxQW9dvSbN3eGlF8uHLgGo2DaOmLXn8Gicn-Sul4BBc6htPmJXtn9IbwRaKmeAA58HtdsoTgnfXrrxV-j504y6t_iE8olEvehc14lma4kQj0NXdlob3i7tj7A-Nstntscy0qGamk41kD5rS64C8j4c6wuWpOmPTPlyJ8T_w21_FT6gtjyNkjjW6jfAHcAfRWuysfPi4iTKXqQrE2ip',
+      '/images/casa-lomas-verdes.jpg',
     imageAlt: 'Residencia en ladera Casa Lomas Verdes de hormigón blanco en voladizo',
     featured: false,
     location: 'Colinas de Lomas Verdes',
@@ -193,7 +193,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Atrio vidriado con luz natural, galerías de travertino y arbolado interior.',
     directoryDescription: 'Atrio de vidrio iluminado con galerías de travertino y árboles interiores.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA6v_9K5VAdoMRh_HEEN51Imlr16kML7jCdos5BMoxuyH8OyYYpLJyA2n8sTk0erSMjLP1Gsq6Kz9orcyqGja2h8maLI44nPLrMS2BuWb5iBQQj4Es_9Ok1wvRzQXha1NV1CtbeHCUVosx3SgusWzdvSEI4v7ffEmgLJv7gucKSvKRlaN1CEmjjITVJwsal8IEq5A8gPfw-LKnKgm5GlwBygxvSvoCfYqqNd0bcPhxzbez8zbQB',
+      '/images/galeria-urbana-norte.jpg',
     imageAlt: 'Galería comercial con lucernario Galería Urbana Norte',
     featured: false,
     location: 'Sector Metropolitano Norte',
@@ -215,7 +215,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Celosías de madera y patio de lectura con iluminación natural.',
     directoryDescription: 'Celosías de madera y patio de lectura con luz natural.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAZguqWoWPHtG2oquf6G6Tkna-gcGS1vcH5-qgU6PAk0-F2GSHQnQFn5oq5ldlk7i41-0Ht2TO59YFWigDd4mN8qqUe2GmzGx29tb3t3xJdoCFK10LwwrMlFY3-vtAwb4j-zJEvbtPkhSWH3V1Uh6ShGOIVLpcj0LtO6XfCq1PC3mFw92UokcPDmaHY0DQgbKirBHz4UR5-EpxSYs9Xlp5oocfgXgFnfIre6nhQqT87c_Ri3ZfspG50tjIW',
+      '/images/biblioteca-publica-del-parque.jpg',
     imageAlt: 'Biblioteca de concreto y madera Biblioteca Pública del Parque',
     featured: false,
     location: 'Parque Metropolitano Sur',
@@ -237,7 +237,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Fachada bioclimática de vidrio con bandas vegetales verticales.',
     directoryDescription: 'Fachada de vidrio bioclimática con franjas vegetales verticales.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCPI11f06c0YXVG_VHUGStM2RfJvJO95IlmH1_UlcGx3HzS2PdJcE9l4vNZbN7hN2n4SvUqWzHROoFqnEZ0ykr5gCWBYA5NrGtVahg4E_7T0zgHlz-GzvJcerdSLtVzhWm0D8FSMY6KzBnvl-WTAPc9LiFXlQfm9YoyMawHBBLps2Or8Mee8lYQBYlypmApqImwDoReSS_6_o8V4wcgYnS14h4-TTZBYBYtEH0oYPmSzeVzl0V0ceu1Kb1cew',
+      '/images/torre-botanica-sur.jpg',
     imageAlt: 'Edificio sostenible de oficinas Torre Botánica Sur',
     featured: false,
     location: 'Eje Empresarial Sur',
@@ -259,7 +259,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Aleros profundos de cedro y basamentos de piedra entre árboles maduros.',
     directoryDescription: 'Aleros profundos de cedro y zócalos de piedra entre árboles.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBhO2YWQPpfgkqaoFMAM2l34MnVKURVH3XjEab3c7vhRTPj5wXL9NlYcKb3s_IrwyCsG2vD6fADiz7vvgYxXLCnqLXb2JrQsSSU1n7T-c2Fd-8J2-zSGGExGXRtERn04tW-r8U7JaIbeXqfkQHtQBU1teabdMLxywPZ4aoVZfgqaIIc7u5Ok6skK7u1VR2vSX1zupZseHu4AEmT7goePiGUB86WZj_JENoro84RkGYP1DBsbS-ZxQ',
+      '/images/residencia-del-bosque.jpg',
     imageAlt: 'Pabellón de madera y piedra Residencia del Bosque',
     featured: false,
     location: 'Reserva Forestal Los Pinos',
@@ -281,7 +281,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Columnatas de concreto blanco que enmarcan patios gastronómicos sombreados.',
     directoryDescription: 'Columnatas de hormigón blanco enmarcando patios gastronómicos.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDuYfM3OP_afYhdumRMrfwdpFoFU1GdMtknw_ox5EruochNjwhoD69pCSs0auOmNynbZbOhjPW0No5jpy1eY36O_kWe5t9xvSk1ngPJpqOvs35dcrKwQPE01P7H_AukVmr_1jBF7oPdcej9rAcn5VFyI6HVpYNR0bTBIbaPD7Ks7sgiRP6lwKszbfmQZprkLIm_Xb70CxVVL9-FFxsW1T32iKKNivCpsyi3F2qTM2KE4sPzrC8',
+      '/images/plaza-del-sol-mercado.jpg',
     imageAlt: 'Plaza comercial vecinal Plaza del Sol Mercado',
     featured: false,
     location: 'Barrio El Sol',
@@ -303,7 +303,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Terrazas cívicas esculpidas, pérgolas de sombra y ciclovías.',
     directoryDescription: 'Terrazas cívicas esculpidas, pérgolas de sombra y ciclovías.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBoqm0Z2frglEh_XAnAsMqPvbcmJwpHtGQIEQVFFf9Ps5vxZrOtKBsiUyQaDZEU2KrreZGVwsdo8HH9gkqRiy4UwjKS2NA9V8dVS2iWsOCBTOVSquQZXvBGMAdHrn_pm3YN-TF_yAZ0PSPn9nn_pAQp4-xyWlBGYXZEwIxX4bkjJYD1TBHxjC45wnMyJB2vmky3VMYhsYI9EkD0oPM_BY51-ckDtlJ1qJ1gCMk6GkP5bojzKk0-Kg',
+      '/images/parque-lineal-del-rio.jpg',
     imageAlt: 'Paseo urbano y terrazas de concreto Parque Lineal del Río',
     featured: false,
     location: 'Ribera del Río Grande',
@@ -325,7 +325,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Columnata rítmica de concreto sobre plaza comercial en planta baja.',
     directoryDescription: 'Columnata rítmica de hormigón sobre plaza comercial en planta baja.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC2J25vHxjMSKg64AJTUB1sA_sDD-4wByP8XVfd8dhkKZHFvNk21_FV0Zx8qThC4bel1roVzWU2S1LvY2oSE3YaT40OwWoBHEvEjJmldU8bn73qqJURovBvwoH42NJ7TSch7p7wrRNwyo2MBIowfOSarIjY-s_Jm45RK7ax9v_cEj69hpvKMN7iL3hU-20eXDpqhzxu7LQjKvDuzuSFiDjJm76Z541KNatW9XgDZDxX_smVmLFm9HhhoyTLHw',
+      '/images/complejo-corporativo-alborada.jpg',
     imageAlt: 'Edificio de uso mixto Complejo Corporativo Alborada',
     featured: false,
     location: 'Avenida La Alborada',
@@ -347,7 +347,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Muros de piedra caliza clara, pérgolas sombreadas y espejo de agua.',
     directoryDescription: 'Muros de caliza clara, pérgolas sombreadas y espejo de agua.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDjR7WIkVeBR8O7PjWTuZPWxjPn34bkmWL-fMcm1stoMmIVylZC13x1cV_Lks3KjhTziOGU-WLxfAECe79tRHWpaa-dCg9U9cIg5U2d5hwv1FHCR7kwrzxktKDDj7zHPhdfdmzU4Jz3BUTAWl-2KFEO4v4FLVKlnNjLa93uwP8JiMoba73QvCF_37pCSzYpJY6Z8aS7Hr1Me2fMX9o5lBTh4vlS9gvsg6Ug0zaeNPPa1KZmU-o',
+      '/images/villa-costa-serena.jpg',
     imageAlt: 'Casa costera de piedra caliza Villa Costa Serena',
     featured: false,
     location: 'Borde Costero Serena',
@@ -369,7 +369,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Cerchas de madera con claraboyas y nave comercial peatonal abierta.',
     directoryDescription: 'Cerchas de madera con lucernarios y nave peatonal abierta.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBfLq6YSdltnGg0oCgnq1IrpTQZEgGdZTOqdpTDSnv5d1NfQd1szi3OVKpdtCS8H5IU0RoNC5BrRTyy9zn1DLJFwooSYB1GOuSqv9HjoEOWLzCtkZGRKaTL_zexKFLVFoDJgvvOeno0j8Za6iORmYrdUIuQ9bAuK7wZYp9Xtp2ExWxIHznGQOL9sK8VsT9_uNa_JtYqbl3XATl-j6oHDdF96lSkFrWdnEQRfQxzBDWxn0WOGkIg',
+      '/images/mercado-central-alameda.jpg',
     imageAlt: 'Mercado de acero y madera Mercado Central Alameda',
     featured: false,
     location: 'Centro Urbano Alameda',
@@ -391,7 +391,7 @@ export const PROJECTS: ArchitecturalProject[] = [
     description: 'Columnata de vidrio y acero que conecta laboratorios y patio central.',
     directoryDescription: 'Columnata de acero y vidrio conectando laboratorios y patio central.',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrByUqOHvWWgUYVIMzfGYXF_uT1CqaU9nRuVgWgik9D_5R4AbRXOn9FS40G865JToygjDU7bKhZqHXQTnygE91EanULXY4bTiFdTuMPVCUsYjoSM085MFIerFPb06CuPyFhCxKl-U4klYMLjtC0N8XmBTzLUEhWXwF66XxGpErJynoPga93yIWZ40AHH15emD_TPuYZhEfx9IsHI7LJN61kiQ0_dHfFbIhrVZVHYlEcL92wc2AVfqg',
+      '/images/campus-de-innovacion-urbana.jpg',
     imageAlt: 'Columnata de vidrio y plaza central Campus de Innovación Urbana',
     featured: false,
     location: 'Distrito Universitario',
