@@ -1,7 +1,7 @@
 import { ArchitecturalProject, DirectoryMeta, PageView, ProjectCategory } from '../types';
 
 export const HERO_IMAGE = {
-  url: 'https://lh3.googleusercontent.com/aida/ALJJyrCZElNaODr42sTCESDi8g3g_951rRkhzTPLBX08cNz9r9jJkREKHzQKrQPh8Yh7Tm9RD76NScvfoTbMo5MSoZJLBjCk-tuLLnKqPkvLH4c2XpOR-rQRZwGlV1UvjedoS55w7Ylpn7BH_9_FhVoBXDlZ9-hJV4TUTiz92-X--t2hZPAg-xN-XLl1qWn2qxNZmr-e2HhPT5pa58qjFgRzFF9zxv1tKhPgZ95U2RafaWioUjulRF5--UjQ-jAhWA',
+  url: '/images/hero.jpg',
   alt: 'Obra arquitectónica en voladizo de concreto y madera diseñada por Menoscal Tufiño Proyectos',
 };
 
